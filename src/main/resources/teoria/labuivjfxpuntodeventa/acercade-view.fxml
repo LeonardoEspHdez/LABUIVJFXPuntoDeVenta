@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="323.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25">
+   <children>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="123.0" layoutY="115.0" text="Software Punto de Venta" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="168.0" layoutY="161.0" text="Desarrollado por: Leonardo Esparza Hernández" textAlignment="CENTER" textFill="#596cff" />
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="259.0" layoutY="191.0" text="Versión: 1.00" textAlignment="CENTER" />
+   </children>
+</AnchorPane>
