@@ -1,4 +1,5 @@
 module-info.class
 teoria\labuivjfxpuntodeventa\App.class
 teoria\labuivjfxpuntodeventa\PrincipalController.class
+teoria\labuivjfxpuntodeventa\LoginController.class
 teoria\labuivjfxpuntodeventa\ProductosController.class

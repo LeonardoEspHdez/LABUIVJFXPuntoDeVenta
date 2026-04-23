@@ -17,9 +17,9 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-        scene = new Scene(loadFXML("ventanaprincipal-view"));
+        scene = new Scene(loadFXML("login"));
         stage.setScene(scene);
-        stage.setMaximized(true);
+        stage.setMaximized(false);
         stage.setTitle("Sistema Punto de Venta");
         stage.show();
     }
